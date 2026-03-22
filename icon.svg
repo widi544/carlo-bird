@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Hintergrund -->
+  <rect width="512" height="512" rx="100" fill="#1a1a4a"/>
+
+  <!-- Körper -->
+  <radialGradient id="body" cx="45%" cy="40%" r="55%">
+    <stop offset="0%" stop-color="#ffe066"/>
+    <stop offset="100%" stop-color="#f5a800"/>
+  </radialGradient>
+  <circle cx="256" cy="270" r="140" fill="url(#body)"/>
+
+  <!-- Flügel -->
+  <ellipse cx="200" cy="230" rx="100" ry="55" fill="#e0a800" transform="rotate(-15 200 230)"/>
+
+  <!-- Bauch -->
+  <ellipse cx="300" cy="305" rx="70" ry="58" fill="#fff8dc"/>
+
+  <!-- Auge weiß -->
+  <circle cx="330" cy="225" r="48" fill="white"/>
+  <!-- Pupille -->
+  <circle cx="345" cy="222" r="28" fill="#222"/>
+  <!-- Glanzpunkt -->
+  <circle cx="355" cy="212" r="10" fill="white"/>
+
+  <!-- Schnabel -->
+  <polygon points="370,255 460,275 370,300" fill="#ff8c00"/>
+
+  <!-- "C" Text -->
+  <text x="215" y="295" font-family="Arial Black, sans-serif" font-size="110" font-weight="900" fill="#a06000">C</text>
+</svg>

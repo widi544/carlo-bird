@@ -1,0 +1,18 @@
+{
+  "name": "Carlo Bird",
+  "short_name": "Carlo Bird",
+  "description": "Das Flappy Bird Spiel von Carlo – weiche den Rohren aus!",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#1a1a2e",
+  "theme_color": "#f5c518",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
